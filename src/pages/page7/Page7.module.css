@@ -1,0 +1,74 @@
+.grid3 {
+  padding: 30px;
+  max-width: 1300px;
+  margin: 30px;
+  background-color: var(--bg-color);
+  color: #af75a9;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  /*border: 1px solid rgb(43, 41, 42);*/
+  height: 90%;
+}
+
+.grid3>h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #b987b4;
+  text-align: center;
+  text-shadow: 2px 2px 5px rgba(134, 133, 133, 0.4);
+}
+
+.grid3>h2::first-letter {
+  font-size: 200%;
+  font-weight: 100;
+  color: #ad53a4;
+  font-family: 'Georgia', serif;
+  margin-right: 1px;
+}
+
+.grid31, .grid32, .grid33 {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content:left;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 500;
+  color: #893b82;
+}
+
+select, input[type="checkbox"] {
+  font-size: 16px;
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.note {
+  font-style: italic;
+  font-size: 14px;
+  text-align: center;
+  color: #666;
+}
+
+.optionLight{
+  background-color: #f4eff3;
+  color: #4a0840;
+}
+
+.optionDark {
+  background-color: #f4eff3;
+  color: #4a0840;
+}
+
+.select{
+    background-color: #f4eff3;
+    color: #4a0840;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: #f5f2f2; 
+  cursor: pointer;
+  margin-left: 10px;
+}

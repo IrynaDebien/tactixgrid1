@@ -1,0 +1,138 @@
+/* src/layout/1header/Header.css
+   Сетка из трёх колонок: левая (135px), центральная (auto), правая (200px).
+   Использует grid-template-areas для позиционирования блоков grid11, grid12 и grid13.
+   Центральный блок содержит стили для заголовка с выравниванием и тенью. */
+
+.grid1{
+    display: grid;
+    grid-template-columns: 170px auto 600px;  
+    grid-template-areas: 
+    'grid11 grid12 grid13';
+   /* border: 1px solid rgb(245, 6, 6); */
+    background: linear-gradient(90deg, #ead5e8, #7b677c, #ead5e8, #a693a6, #ebc6ea);
+    height: 100%;
+}
+
+.grid11 {
+    grid-area: grid11;
+    padding-top: 10px;
+    color:whitesmoke ;
+    text-shadow: 4px 2px 5px rgb(134, 133, 133);
+    text-align: center;
+    /*border: 1px solid rgb(43, 41, 42);*/
+    font-weight: bold;
+    font-size: 14px;
+    font-style: italic;
+    font-family: 'Segoe UI', sans-serif;
+}
+.grid12 {
+    grid-area: grid12;
+    /*border: 1px solid rgb(43, 41, 42);*/
+    text-align: center;
+    text-shadow: 2px 2px 5px rgb(134, 133, 133);
+    padding-top: 10px;
+}
+
+.searchInput {
+  width: 80%;
+  max-width: 600px;
+  height: 36px;
+  padding-left: 35px;
+  border: none;
+  border-radius: 10px;
+  background-color: white;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='gray' class='bi bi-search' viewBox='0 0 16 16'%3E%3Cpath d='M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85zm-5.242 1.398a5.5 5.5 0 1 1 0-11 5.5 5.5 0 0 1 0 11z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 10px center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  font-size: 16px;
+  font-family: 'Segoe UI', sans-serif;
+  font-style: italic;
+  outline: none; /* убирает чёрную рамку */
+}
+
+/* ✨ При фокусе или наведении — светло-серая рамка */
+.searchInput:focus,
+.searchInput:hover {
+  border: 1px solid #ccc;
+}
+
+.grid13 {
+    grid-area: grid13;
+    /*border: 1px solid rgb(43, 41, 42);*/
+    display: grid;
+    grid-template-columns: 300px 300px;
+    grid-template-areas: 'grid131 grid132';
+}
+
+
+
+
+
+.grid131 {
+    grid-area: grid131;
+    padding-right: 15px;
+    text-align: center;
+    font-style: italic; /* курсив */
+    font-weight: bold; /* жирный */
+    text-transform: lowercase;
+    color:whitesmoke ;
+    font-family: 'Georgia', 'Times New Roman', serif; /* элегантный шрифт */
+    text-shadow: 2px 2px 6px rgba(124, 44, 116, 0.5);
+    padding-top: 20px;
+    /*border: 1px solid gray;*/
+}
+
+
+.grid132 {
+    grid-area: grid132;
+    /*border: 1px solid gray;*/
+}
+
+.gridUserRow {
+    display: grid;
+    grid-template-columns: 20px 280px;
+    align-items: center;
+
+}
+
+.roleBadge {
+    color:whitesmoke ;
+    font-size: 0.8rem;
+    padding-top:10px;
+}
+
+.miniButton1 {
+    width: 250px;
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #aeaaae, #f9f4f8, #b8b3b8, #f5edf5);
+    color: #85576e;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+.miniButton2 {
+    width: 270px;
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #aeaaae, #f9f4f8, #b8b3b8, #f5edf5);
+    color: #85576e;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+
+
+

@@ -1,0 +1,61 @@
+
+.grid3 {
+  display: grid;
+  grid-template-columns: 650px auto;
+  grid-template-rows: 50px 330px 1fr; /* ← вместо auto */
+  grid-template-areas: 
+    'grid31 grid31'
+    'grid32 grid33'
+    'grid34 grid34';
+  border: 2px solid rgb(245, 6, 26); 
+  border-radius: 20px;
+  height: 100%;
+}
+
+.grid31 {
+    grid-area: grid31;
+    border: 1px solid rgb(43, 41, 42);
+    text-align: center;
+    text-shadow: 2px 2px 5px rgb(134, 133, 133);
+}
+.grid32 {
+    grid-area: grid32;
+    border: 1px solid rgb(43, 41, 42);
+}
+.grid33 {
+    grid-area: grid33;
+    border: 1px solid rgb(43, 41, 42);
+}
+.grid34 {
+  grid-area: grid34;
+  border: 1px solid rgb(43, 41, 42);
+  overflow: auto;       /* прокрутка только при необходимости */
+  min-height: 100%;     /* растягивается на всю доступную высоту */
+  padding: 10px;        /* чтобы текст не прилипал к краям */
+  box-sizing: border-box; /* учитывает padding в высоте */
+}
+
+
+.grid32>img{
+    width: 600px;
+    border-radius: 25px;
+    box-shadow: 0 16px 38px -12px rgba(233, 231, 231, 0.56), 0 4px 25px 0px rgba(0, 0, 0, 0.12), 0 8px 10px -5px rgba(224, 220, 220, 0.2);
+    /* border: 2px solid rgb(6, 189, 245); */
+}
+
+h2 {
+  font-size: 24px;
+  font-style: italic;
+  color: #93528c;
+  text-align: center;
+  text-shadow: 2px 2px 5px rgba(134, 133, 133, 0.4);
+}
+
+
+h2::first-letter {
+  font-size: 200%;         /* Увеличение размера */
+  font-weight: 100;
+  color: #7c2c74;          /* Цвет */
+  font-family: 'Georgia', serif; /* Элегантный шрифт */
+  margin-right: 1px;       /* Отступ от остального текста */
+}

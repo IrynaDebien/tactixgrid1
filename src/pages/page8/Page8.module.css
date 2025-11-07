@@ -1,0 +1,89 @@
+.gridLogin {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 24px;
+  width: 450px;
+  margin: 60px auto;
+  padding: 32px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.gridHeader {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.gridForm {
+  display: grid;
+  gap: 16px;
+}
+
+.gridRow {
+  display: grid;
+  gap: 6px;
+}
+
+.input {
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 2px solid #c8a2c8;
+  background-color: #fdf8fd;
+  box-shadow: 0 2px 6px rgba(123, 103, 124, 0.15);
+  font-size: 16px;
+  color: #333;
+}
+
+.button {
+  padding: 12px;
+  background-color: #7c2c74;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.2s ease;
+}
+
+.button:hover {
+  background-color: #a84ca8;
+}
+
+.alert {
+  color: #ff4d4f;
+  font-weight: 600;
+  text-align: center;
+  font-size: 14px;
+}
+
+.gridFooter {
+  font-size: 0.9rem;
+  text-align: center;
+  color: #666;
+}
+
+/* Кнопка закрытия */
+.closeButton {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 20px;
+  color: #ff4d4f;
+  cursor: pointer;
+  font-weight: bold;
+  background: none;
+  border: none;
+  z-index: 10;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.closeButton:hover {
+  color: #d9363e;
+  transform: scale(1.1);
+}

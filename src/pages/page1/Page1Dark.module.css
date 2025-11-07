@@ -1,0 +1,167 @@
+.grid3 {
+  display: grid;
+  grid-template-columns: 650px auto;
+  grid-template-rows: 50px auto;
+  grid-template-areas: 
+    'grid31 grid31'
+    'grid32 grid33';
+  height: 100%;
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+
+}
+
+.grid31 {
+  grid-area: grid31;
+  text-align: center;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.2);
+  background-color: #2a2a2a;
+
+}
+
+.grid32 {
+  grid-area: grid32;
+  position: relative;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+}
+
+.taskScroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.grid32a {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(90deg, #0e0e0e, #070709, #05011f);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+  z-index: 10;
+}
+
+.grid32a:hover {
+  transform: scale(1.1);
+    background: linear-gradient(145deg, #0c0c0c, #04011c);
+  box-shadow:
+    inset 0 1px 2px rgba(255, 255, 255, 0.05),
+    0 6px 12px rgba(0, 17, 36, 0.4),
+    0 0 0 2px rgba(14, 1, 100, 0.5);
+}
+
+.grid33 {
+  grid-area: grid33;
+  position: relative;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  background-color: #2a2a2a;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.scrollArea {
+  height: 100%;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+.hour {
+  height: 60px;
+  padding: 5px 10px;
+  border-bottom: 1px solid #444;
+  font-size: 14px;
+  color: #f6f3f6;
+  font-style: italic;
+}
+
+.hourEmpty {
+  height: 60px;
+  padding: 5px 10px;
+  border-top: 1px dashed #555;
+  font-size: 14px;
+  color: #aaa;
+  font-style: italic;
+  text-align: center;
+}
+
+.grid33a {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background-color: rgba(30, 30, 30, 0.9);
+  padding: 6px 10px;
+  border: 1px solid #555;
+  border-radius: 12px;
+  display: flex;
+  gap: 6px;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  margin-right: 20px;
+}
+
+.grid33b {
+  font-size: 30px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+ 
+}
+
+.grid33b:hover {
+  transform: scale(1.2);
+}
+
+.grid31h {
+  font-size: 24px;
+  font-style: italic;
+  color: #f1eef1;
+  text-align: center;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.2);
+}
+
+.grid31h::first-letter {
+  font-size: 200%;
+  font-weight: 100;
+  color: #f6f3f6;
+  font-family: 'Georgia', serif;
+  margin-right: 1px;
+}
+
+.taskScroll::-webkit-scrollbar,
+.scrollArea::-webkit-scrollbar {
+  width: 10px;
+}
+
+.taskScroll::-webkit-scrollbar-track,
+.scrollArea::-webkit-scrollbar-track {
+  background: #2a2a2a; /* фон трека */
+}
+
+.taskScroll::-webkit-scrollbar-thumb,
+.scrollArea::-webkit-scrollbar-thumb {
+  background-color: #04011c; /* сам бегунок */
+  border-radius: 6px;
+  border: 2px solid #2a2a2a; /* ободок вокруг бегунка */
+}
+
+.taskScroll,
+.scrollArea {
+  scrollbar-width: thin;
+  scrollbar-color: #555 #04011c; /* бегунок и трек */
+}

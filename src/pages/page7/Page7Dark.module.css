@@ -1,0 +1,75 @@
+.grid3 {
+  padding: 30px;
+  margin: 10;
+  background-color: #2c2b2b; /* глубокий чёрный фон */
+  color: #fff; /* белый текст */
+  box-shadow: 10px rgba(0, 0, 0, 0.4);
+  height: 100%;
+  width: 100%;
+}
+
+.grid3>h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #bcb4dc;
+  text-align: center;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.2);
+}
+
+.grid3>h2::first-letter {
+  font-size: 200%;
+  font-weight: 100;
+  color: #6e5aa8;
+  font-family: 'Georgia', serif;
+  margin-right: 1px;
+}
+
+.grid31, .grid32, .grid33 {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 500;
+  color: #f0f0f0;
+
+}
+
+select, input[type="checkbox"] {
+  font-size: 16px;
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid #555;
+  background-color: #222;
+  color: #fff;
+}
+
+.note {
+  font-style: italic;
+  font-size: 14px;
+  text-align: center;
+  color: #aaa;
+}
+
+.optionLight{
+  background-color: #e7e0f6;
+  color: #030538;
+}
+
+.optionDark {
+    background-color: #e7e0f6;
+    color: #030538;
+}
+
+.select{
+    background-color: #302e2e;
+    color: #e7e0f6;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: #2e2e2e;
+  cursor: pointer;
+  margin-left: 10px;
+}

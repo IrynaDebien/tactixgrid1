@@ -1,0 +1,104 @@
+.grid2 {
+  display: grid;
+  grid-template-rows: 40px 40px 40px 40px 40px 40px 40px 10px 40px 10px 40px;
+  grid-template-areas:
+    'grid2a'
+    'grid20'
+    'grid21'
+    'grid22'
+    'grid23'
+    'grid24'
+    'grid25'
+    'divider1'
+    'grid26'
+    'divider2'
+    'grid27';
+  padding: 20px;
+  background: white;
+  font-family: 'Segoe UI', sans-serif;
+  row-gap: 10px;
+  height: 100%;
+}
+
+/* Заголовок */
+.grid2a {
+  grid-area: grid2a;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: #7c2c74;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 3px rgba(124, 44, 116, 0.3);
+  margin-bottom: 10px;
+}
+
+/* Ссылки */
+.grid20,
+.grid21,
+.grid22,
+.grid23,
+.grid24,
+.grid25,
+.grid26,
+.grid27 {
+  grid-area: inherit;
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #7c2c74;
+  background-color: #f5f0f7;
+  border: 1px solid #ebdbeb;
+  border-radius: 12px;
+  text-decoration: none; 
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(124, 44, 116, 0.2); /* ✅ объём */
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.grid20:hover,
+.grid21:hover,
+.grid22:hover,
+.grid23:hover,
+.grid24:hover,
+.grid25:hover,
+.grid26:hover,
+.grid27:hover {
+  background-color: rgba(124, 44, 116, 0.1);
+  transform: translateY(-1px);
+}
+
+.grid20:active,
+.grid21:active,
+.grid22:active,
+.grid23:active,
+.grid24:active,
+.grid25:active,
+.grid26:active,
+.grid27:active {
+  transform: scale(0.97);
+}
+
+/* Разделители */
+.divider1 {
+  grid-area: divider1;
+  height: 1px;
+  width: 80%;
+  margin: 14px auto;
+  background: linear-gradient(to right, #d1c1d8, #e0e0e0, #d1c1d8);
+  border-radius: 1px;
+}
+
+.divider2 {
+  grid-area: divider2;
+  height: 1px;
+  width: 80%;
+  margin: 14px auto;
+  background: linear-gradient(to right, #d1c1d8, #e0e0e0, #d1c1d8);
+  border-radius: 1px;
+}

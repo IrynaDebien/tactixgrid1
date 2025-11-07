@@ -1,0 +1,70 @@
+
+.grid3 {
+  display: grid;
+  grid-template-columns: 650px auto;
+  grid-template-rows: 50px 330px 1fr; /* ← вместо auto */
+  grid-template-areas: 
+    'grid31 grid31'
+    'grid32 grid33'
+    'grid34 grid34';
+
+  height: 100%;
+  background-color: rgb(48, 46, 46);
+  color: whitesmoke;
+}
+
+
+.grid31 {
+    grid-area: grid31;
+    text-align: center;
+    text-shadow: 2px 2px 5px rgb(134, 133, 133);
+    color: whitesmoke;
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.grid31> first-letter {
+  font-size: 200%;         /* Увеличение размера */
+  font-weight: 100;
+  color: whitesmoke;
+  font-family: 'Georgia', serif; /* Элегантный шрифт */
+  margin-right: 1px;       /* Отступ от остального текста */
+}
+.grid32 {
+    grid-area: grid32;
+    border: 1px solid rgb(56, 52, 52);
+    box-shadow:
+  0 4px 12px rgba(0, 0, 0, 0.08),   /* лёгкая тень вниз */
+  0 1px 4px rgba(0, 0, 0, 0.04);    /* дополнительная мягкость */
+
+}
+.grid33 {
+    grid-area: grid33;
+    border: 1px solid rgb(56, 52, 52);
+    box-shadow:
+  0 4px 12px rgba(0, 0, 0, 0.08),   /* лёгкая тень вниз */
+  0 1px 4px rgba(0, 0, 0, 0.04);    /* дополнительная мягкость */
+
+}
+.grid34 {
+  grid-area: grid34;
+  overflow: auto;       /* прокрутка только при необходимости */
+  padding: 10px;        /* чтобы текст не прилипал к краям */
+  box-sizing: border-box; /* учитывает padding в высоте */
+  margin: 25px;
+}
+
+.grid32 img,
+.grid33 img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 8px;
+  box-shadow:
+    0 12px 32px rgba(0, 0, 0, 0.5),         /* глубокая основная тень */
+    0 6px 18px rgba(255, 255, 255, 0.1),    /* мягкое свечение для светлой фото */
+    0 2px 6px rgba(255, 255, 255, 0.05);    /* лёгкий контур */
+  display: block;
+  margin: 25px auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
